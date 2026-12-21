@@ -1,0 +1,4 @@
+# This is an 8086 assembly project: there are NO Python/pip packages to install.
+#
+# Required software:
+#   - EMU8086 emulator (Windows)
